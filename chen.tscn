@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://5rumkpho1fb"]
+
+[ext_resource type="Script" path="res://chen.gd" id="1_5yrv6"]
+[ext_resource type="Texture2D" uid="uid://b0da7mrihhily" path="res://微信图片_20251007011743_144_157.png" id="1_liw6e"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_22duc"]
+radius = 15.0333
+
+[node name="chen" type="CharacterBody2D"]
+script = ExtResource("1_5yrv6")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1, 2)
+scale = Vector2(0.126131, 0.126033)
+texture = ExtResource("1_liw6e")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_22duc")

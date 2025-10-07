@@ -1,0 +1,54 @@
+[gd_scene load_steps=4 format=3 uid="uid://kr6ax5rx3h6w"]
+
+[ext_resource type="Texture2D" uid="uid://ch68gfoefpwn2" path="res://微信图片_20251007115215_149_157.png" id="1_8k44r"]
+[ext_resource type="Script" path="res://control.gd" id="1_itdni"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_4jgfl"]
+
+[node name="endgame" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_itdni")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+modulate = Color(0, 0, 0.109804, 0.0784314)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("CanvasTexture_4jgfl")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = 73.0
+offset_top = 11.0
+offset_right = 1097.0
+offset_bottom = 287.0
+texture = ExtResource("1_8k44r")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 0
+offset_left = 501.0
+offset_top = 339.0
+offset_right = 689.0
+offset_bottom = 413.0
+theme_override_font_sizes/font_size = 30
+text = "重新开始"
+
+[node name="Button2" type="Button" parent="."]
+offset_left = 501.0
+offset_top = 437.0
+offset_right = 689.0
+offset_bottom = 511.0
+theme_override_font_sizes/font_size = 30
+text = "返回首页
+"
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Button2" to="." method="_on_button_2_button_down"]

@@ -1,0 +1,68 @@
+[gd_scene load_steps=3 format=3 uid="uid://dp7dpcl5ggwvb"]
+
+[ext_resource type="Texture2D" uid="uid://b0da7mrihhily" path="res://微信图片_20251007011743_144_157.png" id="1_b4ks6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g31lk"]
+size = Vector2(21, 237)
+
+[node name="zhangai" type="Node2D"]
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(-1, 4)
+
+[node name="Sprite2D" type="Sprite2D" parent="Node2D"]
+position = Vector2(1, -1)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Node2D"]
+position = Vector2(1, -121)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Node2D"]
+position = Vector2(1, -96)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, 94)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D5" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, -72)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D6" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, 69)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D7" type="Sprite2D" parent="Node2D"]
+position = Vector2(-1, -48)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D8" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, 44)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D9" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, 21)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="Sprite2D10" type="Sprite2D" parent="Node2D"]
+position = Vector2(0, -25)
+scale = Vector2(0.0921945, 0.0950413)
+texture = ExtResource("1_b4ks6")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+position = Vector2(1, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(-2.5, -9.5)
+shape = SubResource("RectangleShape2D_g31lk")

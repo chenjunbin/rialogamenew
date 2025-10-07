@@ -1,0 +1,109 @@
+[gd_scene load_steps=4 format=3 uid="uid://lfsirxb7nacv"]
+
+[ext_resource type="PackedScene" uid="uid://5rumkpho1fb" path="res://chen.tscn" id="1_h1i2v"]
+[ext_resource type="PackedScene" uid="uid://dp7dpcl5ggwvb" path="res://zhangai.tscn" id="2_txjr5"]
+[ext_resource type="PackedScene" uid="uid://kr6ax5rx3h6w" path="res://control.tscn" id="3_i7j6h"]
+
+[node name="game" type="Node2D"]
+
+[node name="chen" parent="." instance=ExtResource("1_h1i2v")]
+position = Vector2(-1, 326)
+
+[node name="Camera2D" type="Camera2D" parent="chen"]
+limit_left = 0
+limit_top = 0
+limit_bottom = 648
+
+[node name="za" type="Node" parent="."]
+
+[node name="zhangai" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(101, 128)
+
+[node name="zhangai2" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(234, 32)
+
+[node name="zhangai3" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(104, 537)
+
+[node name="zhangai4" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(234, 409)
+
+[node name="zhangai5" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(234, 649)
+
+[node name="zhangai6" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(365, 130)
+
+[node name="zhangai7" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(367, 478)
+
+[node name="zhangai8" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(367, 717)
+
+[node name="zhangai9" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(500, 207)
+
+[node name="zhangai10" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(500, -30)
+
+[node name="zhangai11" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(498, 553)
+
+[node name="zhangai12" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(621, 34)
+
+[node name="zhangai13" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(624, 648)
+
+[node name="zhangai14" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(624, 409)
+
+[node name="zhangai15" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(752, 101)
+
+[node name="zhangai16" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(755, 481)
+
+[node name="zhangai17" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(755, 720)
+
+[node name="zhangai18" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(885, 103)
+
+[node name="zhangai19" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(891, 705)
+
+[node name="zhangai20" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(890, 469)
+
+[node name="zhangai21" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1014, 0)
+
+[node name="zhangai22" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1014, 616)
+
+[node name="zhangai23" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1014, 379)
+
+[node name="zhangai24" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1149, 86)
+
+[node name="zhangai25" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1150, 431)
+
+[node name="zhangai26" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1149, 670)
+
+[node name="zhangai27" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1293, 27)
+
+[node name="zhangai28" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1293, 405)
+
+[node name="zhangai29" parent="za" instance=ExtResource("2_txjr5")]
+position = Vector2(1293, 644)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="endgame" parent="CanvasLayer" instance=ExtResource("3_i7j6h")]
+visible = false
